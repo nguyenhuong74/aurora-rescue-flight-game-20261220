@@ -1,3 +1,6 @@
+// Aurora Rescue — Night Seaplane: entrypoint for the make.fun flight-game bounty.
+// The rescue seaplane, aurora archipelago, crate drops and water landings all live
+// in game/ as static files; this program copies them out and writes the dossier.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
